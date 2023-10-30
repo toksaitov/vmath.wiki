@@ -5,7 +5,8 @@ UML Class Diagrams of Matrix Classes
 
 * In the constructor `MatX(m00: float, m01: float, ...)` the element `mIJ` should go into array `m` at index `I` and `J`.
 * For `Mat4` parameters `m30`, `m31`, and `m32` should be considered translation components `x`, `y`, `z`.
-* `m: float[]` should be 1-D array.
+* `m: float[]` should be a 1-D array.
+* The data types must be immutable.
 
 ## `Mat2` Class
 
